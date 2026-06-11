@@ -2,7 +2,8 @@
 
 **ReaGeo: Reasoning-Enhanced End-to-End Geocoding with LLMs**
 
-Official dataset for the ReaGeo paper
+Official dataset for the ReaGeo paper.  
+📄 Paper: [arXiv:2604.21357](https://arxiv.org/abs/2604.21357)
 
 ## About
 
@@ -59,8 +60,8 @@ If you use this dataset in your research, please cite our paper:
 ```bibtex
 @article{cui2026reageo,
   title={ReaGeo: Reasoning-Enhanced End-to-End Geocoding with LLMs},
-  author={Cui, Jian and Ren, Zhiyuan and Weng, Desheng and Zhao, Yongqi and Wenbin, Gong and Lei, Yu and Dong, Zhenning},
-  journal={arXiv preprint},
+  author={Cui, Jian and Ren, Zhiyuan and Weng, Desheng and Zhao, Yongqi and Gong, Wenbin and Yu, Lei and Dong, Zhenning},
+  journal={arXiv preprint arXiv:2604.21357},
   year={2026}
 }
 ```
